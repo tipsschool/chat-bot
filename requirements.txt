@@ -1,0 +1,3 @@
+# List any Python dependencies here, if applicable.
+# For example:
+# openai==0.10.2
